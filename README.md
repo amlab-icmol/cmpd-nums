@@ -10,6 +10,9 @@ The placeholder syntax and parameter names match reshikist's compound-dictionary
 **bold** compound numbers and **sub-labels** in text, and configurable `##key##`
 placeholder replacement in SVG figures.
 
+## Instructions
+See [README.md](typst-universe/README.md)
+
 ## Repository layout
 
 - `typst-universe/` — the public package: manifest (`typst.toml`), entrypoint
