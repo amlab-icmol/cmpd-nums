@@ -1,0 +1,6 @@
+# Compiled documents and rendered output
+*.pdf
+*.png
+
+# macOS
+.DS_Store
