@@ -1,7 +1,7 @@
 # cmpd-nums
 
 Typst package for compound numbering and label management in chemistry
-documents: bold compound numbers and sub-labels in text, and `##key##`
+documents: **bold** compound numbers and **sub-labels** in text, and configurable `##key##`
 placeholder replacement in SVG figures.
 
 ## Repository layout
